@@ -25,7 +25,7 @@ The dataset and R script are provided to facilitate reproduction of the analysis
 1. Download or clone this repository.
 2. Install the required R packages: `ggplot2` and `mgcv`.
 3. Set the R working directory to the repository folder.
-4. Run `covid19_mortality_analysis.R` to reproduce the analysis, models, figures and predictions.
+4. Run `Covid19_Mortality_Analysis.R` to reproduce the analysis, models, figures and predictions.
 
 ## Acknowledgements
 
