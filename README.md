@@ -1,4 +1,4 @@
-# UK-COVID19-Mortality-Modelling
+# UK COVID-19 Mortality Modelling
 
 ## Project Overview
 
@@ -14,12 +14,18 @@ This undergraduate group project at University College London (UCL) investigates
 
 ## Repository Contents
 
-- `covid19_mortality_analysis.R` — R code for data analysis, statistical modelling and visualization.
-- `covid19_mortality_report.pdf` — Full project report, including methodology, results, figures and model diagnostics.
+- `Covid19_Mortality_Analysis.R` — Complete R code for data preprocessing, statistical modelling, visualization and prediction.
+- `Covid19_Mortality_Report.pdf` — Full project report, including methodology, results, figures and model diagnostics.
+- `UKCovidWave1.csv` — Original dataset used in the analysis.
 
-## Tools
+## Reproducibility
 
-R, ggplot2, mgcv
+The dataset and R script are provided to facilitate reproduction of the analysis.
+
+1. Download or clone this repository.
+2. Install the required R packages: `ggplot2` and `mgcv`.
+3. Set the R working directory to the repository folder.
+4. Run `covid19_mortality_analysis.R` to reproduce the analysis, models, figures and predictions.
 
 ## Acknowledgements
 
